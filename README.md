@@ -18,6 +18,8 @@ The notebook covers exploratory data analysis, invalid-zero cleaning, MinMax sca
 
 > **⚠️ Note:** This is the replication version. It intentionally applies preprocessing to the whole dataset to follow the paper, which causes **data leakage** and inflates the metrics. For a version that splits before scaling and SMOTE and is tuned for recall, see the [Diabetes Prediction Fine-Tuned Project](https://github.com/viochris/Diabetes-prediction-fine-tuned-project). This project is not a medical device.
 
+The data is the Pima Indians Diabetes Database, originally from the National Institute of Diabetes and Digestive and Kidney Diseases and shared through the UCI Machine Learning Repository. This project uses the [Kaggle copy by mragpavank](https://www.kaggle.com/datasets/mragpavank/diabetes). The notebook is also published on Kaggle: **[Open the notebook](https://www.kaggle.com/code/viochristian/ml-prediction-diabetic-code)**
+
 ### ✨ Key Features
 * 📊 **Exploratory data analysis.** Summary statistics, an invalid-zero audit, a correlation heatmap, class distribution plots, and feature importance.
 * 🥊 **5-model comparison.** K-Nearest Neighbors, Gaussian Naive Bayes, Random Forest, Logistic Regression, and XGBoost.
@@ -48,7 +50,7 @@ Published results are easier to trust and to build on when they can be reproduce
 
 | Layer | Tool | Role |
 | :--- | :--- | :--- |
-| **Data source** | [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) | 768 records with 8 features and 1 binary target |
+| **Data source** | [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/mragpavank/diabetes) | 768 records with 8 features and 1 binary target |
 | **Data processing** | Pandas, NumPy | Loading, cleaning, and imputation |
 | **Visualization** | Matplotlib, Seaborn | EDA plots, confusion matrices, and comparison charts |
 | **Preprocessing** | `MinMaxScaler` | Scales all features |
@@ -174,7 +176,12 @@ flowchart TD
 * **Python** 3.10 to 3.12
 * **Package Manager** pip
 
-### 🚀 Run It Locally
+### 🅰️ Run It on Kaggle (No Local Setup Needed)
+Open the published notebook, where the dataset is read from `/kaggle/input/datasets/mragpavank/diabetes/diabetes.csv`.
+
+**[Open the notebook on Kaggle](https://www.kaggle.com/code/viochristian/ml-prediction-diabetic-code)**
+
+### 🅱️ Run It Locally
 
 #### 1. Clone the Repository
 ```bash
@@ -207,7 +214,7 @@ streamlit run app/app.py
 Then open `http://localhost:8501`.
 
 #### 5. Run the Notebook (Optional)
-Download the dataset from Kaggle and change the path `/kaggle/input/pima-indians-diabetes-database/diabetes.csv` in the notebook to your local file.
+Download the dataset from Kaggle and change the path `/kaggle/input/datasets/mragpavank/diabetes/diabetes.csv` in the notebook to your local file.
 ```bash
 jupyter notebook notebooks/ml-prediction-diabetic-code.ipynb
 ```
