@@ -178,8 +178,8 @@ flowchart TD
 
 #### 1. Clone the Repository
 ```bash
-git clone https://github.com/viochris/Diabetes-prediction-project.git
-cd Diabetes-prediction-project
+git clone https://github.com/viochris/Diabetes-prediction-paper-replication.git
+cd Diabetes-prediction-paper-replication
 ```
 
 #### 2. Create and Activate a Virtual Environment
